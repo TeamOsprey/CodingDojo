@@ -1,5 +1,11 @@
 # Coding Dojo Meeting Notes
 
+## 2026-12-01
+- Participants: Uma, Saeed, Mark, Tasneem
+- We setup OpenSpec in the application repo using the instrcution from [this](https://github.com/intent-driven-dev/intent-driven-template/tree/main) github repo.
+- Using OpenSpec explorer command, we created an note on the current state of the application.
+- Next session we will review the recommendations for next steps from the application state file and will decide how to proceed.
+
 ## 2026-11-24
 - Participants: Uma, Saeed, Mark
 - We finished the last user story
