@@ -1,6 +1,16 @@
 # Coding Dojo Meeting Notes
 
 
+## 2026-12-15
+- Participants: Uma, Saeed, Mark, Tasneem
+- We completed the changes related to the room links.
+- In our next session, we'll:
+  - Review the changes.
+  - Commit them to the Lobby branch.
+  - Once you're happy with the feature, let me know, and I'll prepare a pull request to merge it into master. I'll ask for your approval before creating it.
+  - Once merged, archive the change from master.
+- Question: Should we update the instructions to use __main__ instead of __master__ throughout?
+  
 ## 2026-12-08
 - Participants: Uma, Saeed, Mark, Tasneem
 - We created the first proposal to fix the link of the lobby page to a room.
