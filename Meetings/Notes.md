@@ -1,6 +1,10 @@
 # Coding Dojo Meeting Notes
 
-
+## 2026-12-22
+- Participants: Uma, Saeed, Mark, Tasneem
+- We discussed how to organize Git-related instructions in OpenSpec, comparing config.yaml with the Git skill (openspec-git-discipline). Since config.yaml is reviewed for every action, we agreed to keep Git-specific instructions in the Git skill to avoid unnecessary processing during unrelated operations.
+- We will continue working on the __Lobby branch__ to complete the remaining functionality, including enabling rooms to have their own games and integrating the existing room creation and joining logic into the lobby page.
+  
 ## 2026-12-15
 - Participants: Uma, Saeed, Mark, Tasneem
 - We completed the changes related to the room links.
